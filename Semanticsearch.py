@@ -1,4 +1,4 @@
-# example of semantic search , run cheyyale as it is closed source
+# example of semantic search , as it is closed source
 from langchain_openai import OpenAIEmbeddings
 from dotenv import load_dotenv
 from sklearn.metrics.pairwise import cosine_similarity
